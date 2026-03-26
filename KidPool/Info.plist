@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>KidPool uses your location to show your driver's position during carpool rides, so you always know where your child is.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>KidPool tracks your route while you're driving a carpool so other parents can see your progress in real time.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>KidPool uses your camera to take a profile photo so other parents can recognize you.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>KidPool accesses your photo library to set your profile picture.</string>
+</dict>
+</plist>
