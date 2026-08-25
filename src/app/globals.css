@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #faf8f3;
+  --paper-raised: #ffffff;
+  --ink: #17160f;
+  --ink-muted: #57544a;
+  --ink-faint: #8c8778;
+  --border: #e6e1d3;
+  --border-strong: #d3ccb8;
+  --accent: #c8461f;
+  --accent-ink: #ffffff;
+  --focus-ring: #1c4d43;
+
+  --status-completed: #2f6b4f;
+  --status-completed-bg: #e9f2ec;
+  --status-action: #a2661a;
+  --status-action-bg: #faf1de;
+  --status-request: #38548f;
+  --status-request-bg: #ecf1fa;
+  --status-none: #8c8778;
+  --status-none-bg: #f1efe6;
+  --status-no-control: #96412c;
+  --status-no-control-bg: #f7ece7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #17160f;
+    --paper-raised: #201e15;
+    --ink: #f4f1e6;
+    --ink-muted: #c3bcac;
+    --ink-faint: #8c8778;
+    --border: #35321f;
+    --border-strong: #47432a;
+    --accent: #ea6a3f;
+    --accent-ink: #17160f;
+    --focus-ring: #7fc7b4;
+
+    --status-completed: #6fbd93;
+    --status-completed-bg: #1e2c22;
+    --status-action: #e0ab53;
+    --status-action-bg: #2c2415;
+    --status-request: #8fb0ee;
+    --status-request-bg: #1c2536;
+    --status-none: #a29c8a;
+    --status-none-bg: #24221a;
+    --status-no-control: #e39479;
+    --status-no-control-bg: #2e1e17;
+  }
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-raised: var(--paper-raised);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-faint: var(--ink-faint);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-inter);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+* {
+  border-color: var(--border);
+}
+
+html,
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
